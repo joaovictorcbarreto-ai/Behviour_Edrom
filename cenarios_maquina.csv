@@ -1,0 +1,461 @@
+cenario,descricao,t,bola_vista,lado,perto,queda,acao_esperada
+1,"bola visível e longe, depois chega perto",0.0,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",0.1,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",0.2,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",0.3,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",0.4,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",0.5,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",0.6,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",0.7,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",0.8,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",0.9,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",1.0,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",1.1,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",1.2,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",1.3,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",1.4,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",1.5,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",1.6,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",1.7,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",1.8,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",1.9,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",2.0,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",2.1,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",2.2,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",2.3,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",2.4,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",2.5,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",2.6,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",2.7,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",2.8,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",2.9,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",3.0,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",3.1,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",3.2,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",3.3,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",3.4,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",3.5,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",3.6,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",3.7,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",3.8,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",3.9,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",4.0,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",4.1,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",4.2,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",4.3,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",4.4,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",4.5,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",4.6,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",4.7,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",4.8,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",4.9,1,centro,0,em_pe,andar
+1,"bola visível e longe, depois chega perto",5.0,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",5.1,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",5.2,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",5.3,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",5.4,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",5.5,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",5.6,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",5.7,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",5.8,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",5.9,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",6.0,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",6.1,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",6.2,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",6.3,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",6.4,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",6.5,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",6.6,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",6.7,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",6.8,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",6.9,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",7.0,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",7.1,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",7.2,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",7.3,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",7.4,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",7.5,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",7.6,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",7.7,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",7.8,1,centro,1,em_pe,parar
+1,"bola visível e longe, depois chega perto",7.9,1,centro,1,em_pe,parar
+2,bola some por 4 s e volta,0.0,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,0.1,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,0.2,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,0.3,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,0.4,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,0.5,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,0.6,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,0.7,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,0.8,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,0.9,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,1.0,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,1.1,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,1.2,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,1.3,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,1.4,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,1.5,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,1.6,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,1.7,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,1.8,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,1.9,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,2.0,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,2.1,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,2.2,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,2.3,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,2.4,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,2.5,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,2.6,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,2.7,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,2.8,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,2.9,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,3.0,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,3.1,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,3.2,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,3.3,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,3.4,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,3.5,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,3.6,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,3.7,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,3.8,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,3.9,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,4.0,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,4.1,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,4.2,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,4.3,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,4.4,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,4.5,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,4.6,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,4.7,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,4.8,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,4.9,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,5.0,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,5.1,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,5.2,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,5.3,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,5.4,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,5.5,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,5.6,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,5.7,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,5.8,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,5.9,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,6.0,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,6.1,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,6.2,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,6.3,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,6.4,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,6.5,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,6.6,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,6.7,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,6.8,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,6.9,0,esquerda,0,em_pe,procurar
+2,bola some por 4 s e volta,7.0,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,7.1,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,7.2,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,7.3,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,7.4,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,7.5,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,7.6,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,7.7,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,7.8,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,7.9,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,8.0,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,8.1,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,8.2,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,8.3,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,8.4,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,8.5,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,8.6,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,8.7,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,8.8,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,8.9,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,9.0,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,9.1,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,9.2,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,9.3,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,9.4,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,9.5,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,9.6,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,9.7,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,9.8,1,esquerda,0,em_pe,andar
+2,bola some por 4 s e volta,9.9,1,esquerda,0,em_pe,andar
+3,queda de frente durante a caminhada,0.0,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,0.1,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,0.2,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,0.3,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,0.4,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,0.5,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,0.6,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,0.7,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,0.8,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,0.9,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,1.0,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,1.1,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,1.2,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,1.3,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,1.4,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,1.5,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,1.6,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,1.7,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,1.8,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,1.9,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,2.0,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,2.1,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,2.2,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,2.3,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,2.4,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,2.5,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,2.6,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,2.7,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,2.8,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,2.9,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,3.0,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,3.1,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,3.2,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,3.3,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,3.4,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,3.5,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,3.6,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,3.7,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,3.8,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,3.9,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,4.0,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,4.1,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,4.2,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,4.3,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,4.4,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,4.5,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,4.6,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,4.7,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,4.8,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,4.9,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,5.0,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,5.1,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,5.2,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,5.3,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,5.4,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,5.5,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,5.6,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,5.7,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,5.8,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,5.9,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,6.0,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,6.1,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,6.2,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,6.3,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,6.4,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,6.5,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,6.6,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,6.7,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,6.8,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,6.9,1,centro,0,caido_frente,levantar_frente
+3,queda de frente durante a caminhada,7.0,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,7.1,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,7.2,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,7.3,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,7.4,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,7.5,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,7.6,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,7.7,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,7.8,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,7.9,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,8.0,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,8.1,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,8.2,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,8.3,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,8.4,1,centro,0,em_pe,parar
+3,queda de frente durante a caminhada,8.5,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,8.6,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,8.7,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,8.8,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,8.9,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,9.0,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,9.1,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,9.2,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,9.3,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,9.4,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,9.5,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,9.6,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,9.7,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,9.8,1,centro,0,em_pe,andar
+3,queda de frente durante a caminhada,9.9,1,centro,0,em_pe,andar
+4,queda de costas durante a busca,0.0,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,0.1,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,0.2,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,0.3,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,0.4,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,0.5,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,0.6,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,0.7,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,0.8,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,0.9,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,1.0,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,1.1,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,1.2,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,1.3,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,1.4,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,1.5,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,1.6,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,1.7,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,1.8,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,1.9,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,2.0,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,2.1,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,2.2,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,2.3,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,2.4,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,2.5,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,2.6,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,2.7,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,2.8,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,2.9,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,3.0,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,3.1,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,3.2,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,3.3,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,3.4,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,3.5,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,3.6,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,3.7,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,3.8,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,3.9,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,4.0,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,4.1,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,4.2,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,4.3,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,4.4,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,4.5,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,4.6,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,4.7,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,4.8,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,4.9,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,5.0,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,5.1,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,5.2,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,5.3,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,5.4,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,5.5,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,5.6,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,5.7,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,5.8,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,5.9,0,direita,0,caido_costas,levantar_costas
+4,queda de costas durante a busca,6.0,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,6.1,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,6.2,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,6.3,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,6.4,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,6.5,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,6.6,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,6.7,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,6.8,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,6.9,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,7.0,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,7.1,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,7.2,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,7.3,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,7.4,0,direita,0,em_pe,parar
+4,queda de costas durante a busca,7.5,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,7.6,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,7.7,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,7.8,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,7.9,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,8.0,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,8.1,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,8.2,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,8.3,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,8.4,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,8.5,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,8.6,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,8.7,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,8.8,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,8.9,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,9.0,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,9.1,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,9.2,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,9.3,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,9.4,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,9.5,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,9.6,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,9.7,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,9.8,0,direita,0,em_pe,procurar
+4,queda de costas durante a busca,9.9,0,direita,0,em_pe,procurar
+5,"depois de levantar, a bola já está visível",0.0,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",0.1,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",0.2,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",0.3,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",0.4,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",0.5,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",0.6,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",0.7,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",0.8,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",0.9,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",1.0,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",1.1,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",1.2,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",1.3,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",1.4,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",1.5,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",1.6,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",1.7,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",1.8,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",1.9,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",2.0,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",2.1,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",2.2,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",2.3,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",2.4,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",2.5,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",2.6,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",2.7,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",2.8,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",2.9,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",3.0,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",3.1,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",3.2,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",3.3,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",3.4,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",3.5,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",3.6,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",3.7,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",3.8,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",3.9,1,centro,0,caido_costas,levantar_costas
+5,"depois de levantar, a bola já está visível",4.0,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",4.1,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",4.2,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",4.3,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",4.4,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",4.5,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",4.6,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",4.7,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",4.8,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",4.9,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",5.0,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",5.1,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",5.2,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",5.3,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",5.4,1,centro,0,em_pe,parar
+5,"depois de levantar, a bola já está visível",5.5,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",5.6,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",5.7,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",5.8,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",5.9,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",6.0,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",6.1,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",6.2,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",6.3,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",6.4,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",6.5,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",6.6,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",6.7,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",6.8,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",6.9,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",7.0,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",7.1,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",7.2,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",7.3,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",7.4,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",7.5,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",7.6,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",7.7,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",7.8,1,centro,0,em_pe,andar
+5,"depois de levantar, a bola já está visível",7.9,1,centro,0,em_pe,andar
